@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: zs-consultancy
+    runtime: static
+    buildCommand: echo "Static website - no build needed"
+    staticPublishPath: .
